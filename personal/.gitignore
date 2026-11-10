@@ -1,0 +1,8 @@
+# personal\ — 개인 실습 칸 (2026-11-10 옛 stateflow-ai-practice 에서 옮김)
+# 각 프로젝트의 .gitignore(projects\*\.gitignore)는 그대로 살아 있다. 여기는 칸 전체에만 해당하는 것.
+
+# 이 폴더를 Obsidian 볼트로 열 때 생기는 화면 상태
+.obsidian/
+
+# SATK 로컬 설정 (상위 matlab-work\.satk 도 추적하지 않는다)
+.satk/

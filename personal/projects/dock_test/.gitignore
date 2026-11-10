@@ -1,0 +1,7 @@
+_덤프/
+_덤프_이전/
+_백업/
+*.slxc
+slprj/
+*.autosave
+*.log

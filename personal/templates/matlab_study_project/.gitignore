@@ -1,0 +1,32 @@
+# MATLAB / Simulink generated files
+work/
+slprj/
+sfprj/
+sccprj/
+codegen/
+*.slxc
+*.mex*
+*.asv
+*.autosave
+*.m~
+*.mat.autosave
+*.slx.bak
+
+# Local logs and generated outputs
+logs/
+outputs/
+.codex-log/
+
+# Raw experimental data and optional external environments
+data/raw/
+.venv/
+__pycache__/
+
+# Local results: keep only the guide
+results/*
+!results/README.md
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

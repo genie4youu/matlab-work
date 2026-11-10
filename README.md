@@ -23,7 +23,7 @@
 | **버전 관리** | 볼트는 `git init` 을 하지 않는 규칙이다. 코드는 버전 관리가 필요하다. 분리하면 여기만 git 을 쓸 수 있다 |
 | **이름 규칙 충돌** | 볼트는 한글 폴더 + 언더스코어 파일. MATLAB 식별자는 하이픈·한글을 못 쓴다 |
 
-`stateflow-ai-practice` 를 볼트 바깥에 둔 것과 같은 이유다.
+개인 실습(옛 `stateflow-ai-practice`)을 볼트 바깥에 둔 것과 같은 이유다 — 그 실습은 2026-11-10 부터 이 안의 `personal\` 에 있다.
 
 ---
 
@@ -49,6 +49,11 @@ matlab-work\
 ├── models\                작업별 결과물 — 작업 하나 = 폴더 하나, 맨 위는 결과물만(slx·build·사양표 × _cur/_ruflo/_ecc), 보조는 _검증\·_그림\
 │   ├── esm_slave_state_machine\   EtherCAT 슬레이브 상태기(공개 표준) — GitHub 공개 거울에 올라감
 │   └── ecapp_master_lifecycle\    EtherCAT 마스터 앱 수명주기(🔴 회사 C 발췌) — 안 올라감
+│
+├── personal\              개인 실습 — 회사 일과 상관없는 공부(2026-11-10 옛 stateflow-ai-practice 를 옮김)
+│                          자기 규칙 personal\AGENTS.md(이 칸 밖 금지 · 회사 내용 금지 · 공개 출처만)
+│                          startup.m 자동 경로 등록에서 빠진다 — 실습 프로젝트는 각자 .prj 로 연다
+│                          공개 거울에는 아직 안 올린다(open_allow.txt 에 없음)
 ├── open_allow.txt         공개 거울에 올릴 경로 목록 (models\<과제> 를 한 줄씩. 여기 없는 것은 안 올라감)
 └── push_open.ps1          공개 거울 동기화 — GitHub genie4youu/matlab-work
 ```

@@ -12,3 +12,14 @@ push_open.ps1
 .gitignore
 .gitattributes
 models/esm_slave_state_machine
+# personal\ — 개인 실습 칸(2026-11-10 사용자 승인). personal 통째로 적지 않고 과제를 한 줄씩 적는다.
+#   적지 않은 것: exchange\ (볼트 노트 사본이 들어 있다) · notes\ (작업공간 운영 기록 — personal\AGENTS.md 가 자동 복사를 막는다)
+#                · archive\ (「공개용 정리 이전」 스냅샷 포함). 올리려면 그 경로를 따로 한 줄 더한다.
+personal/README.md
+personal/AGENTS.md
+personal/.gitignore
+personal/new_matlab_study_project.m
+personal/templates
+personal/projects/README.md
+personal/projects/amr_robot_planning
+personal/projects/dock_test
