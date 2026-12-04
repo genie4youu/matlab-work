@@ -5,8 +5,6 @@
 _shared
 sessions/_README.md
 README.md
-start-session.ps1
-start-session.cmd
 open_allow.txt
 push_open.ps1
 .gitignore

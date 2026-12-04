@@ -32,7 +32,6 @@
 ```
 matlab-work\
 ├── README.md              이 파일
-├── start-session.ps1      컴퓨터 켜고 이것부터 실행
 ├── .gitignore
 │
 ├── m1-supervisor\         M1 감독제어기 (분석 → C 변환 → EtherCAT)
@@ -76,19 +75,13 @@ matlab-work\
 
 ## 시작 순서
 
-```powershell
-powershell -ExecutionPolicy Bypass -File C:\Users\leeyj\matlab-work\start-session.ps1
-```
+Claude Code / Codex 세션을 열면 된다. MATLAB 을 먼저 켤 필요가 없다.
 
-1. 스크립트가 환경을 점검하고 **MATLAB 을 띄운다**
-2. `startup.m` 이 경로 등록 + `satk`(세션 공유)를 **자동으로** 한다
-3. **그 다음에** Claude Code 를 연다 ← 순서가 중요하다
-4. Claude Code 에서 `/mcp` 로 `matlab` 이 connected 인지 확인
+1. 세션이 첫 MATLAB 도구를 부를 때 MCP(`auto` 모드)가 **세션마다 자기 MATLAB 을 창 없이 띄운다**(10~20 s, 세션이 끝나면 같이 내려간다)
+2. `startup.m` 이 SATK 도구 경로 + 이 폴더 경로를 등록하고 `cd` 한다
+3. 모델을 보고 싶으면 세션에 *"모델 보여줘"* — Simulink 창이 뜬다
 
-> 🔴 **MATLAB 이 먼저, Claude Code 가 나중.**
-> MCP 는 Claude Code 가 시작할 때 붙는다. 반대로 하면 도구 목록은 보이는데 호출이 안 된다.
-
-세션을 공유하고 싶지 않은 날은 MATLAB 켜기 전에 `setx MATLAB_NO_SHARE 1`.
+> 2026-12-04 — 공유 데스크톱 방식(`start-session.ps1` 「MATLAB 업무 시작」 → `satk` 공유 → 모든 세션이 한 MATLAB 에 붙음)은 폐지했다. 옛 스크립트는 git 이력에 있다.
 
 ---
 
